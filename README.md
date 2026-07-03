@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 🎙️ Podcast Platform API
 
@@ -326,3 +327,7 @@ POST http://localhost:2001/database/users/auth/login
 **Sahar**
 
 ---
+=======
+# Podcast-Platform-API
+A Node.js backend API built with Express and Sequelize (MSSQL) for managing users, podcasts, and episodes. Includes JWT authentication, bcrypt hashing, Winston logging, Axios external API integration, and a C# script for database creation. Supports nodemon development mode.
+>>>>>>> 04d68f0edc40bd1430906da6ef080f4fd1bb68d2
